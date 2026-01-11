@@ -1,0 +1,23 @@
+{
+    "name": "est/gestion-inscriptions",
+    "description": "Application web de gestion des inscriptions et réinscriptions des étudiants d'une EST",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Votre Nom",
+            "email": "votre.email@est.ma"
+        }
+    ],
+    "minimum-stability": "stable",
+    "config": {
+        "optimize-autoloader": true
+    }
+}
