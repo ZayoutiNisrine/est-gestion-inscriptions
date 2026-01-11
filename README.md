@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Application de Gestion des Inscriptions/Réinscriptions - EST
 
 ## 📋 Description
@@ -36,3 +37,6 @@ Application web complète pour la gestion des inscriptions et réinscriptions de
 - Font Awesome
 
 ## 📁 Structure du projet
+=======
+# est-gestion-inscriptions
+>>>>>>> c34148c58820d6e492165e17d410fee1893250a6
